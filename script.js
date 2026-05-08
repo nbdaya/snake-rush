@@ -36,6 +36,25 @@ function updateDirection(event) {
   }
 
 }
+function setDirection(newDirection) {
+
+  if (newDirection === "UP" && direction !== "DOWN") {
+    direction = "UP";
+  }
+
+  if (newDirection === "DOWN" && direction !== "UP") {
+    direction = "DOWN";
+  }
+
+  if (newDirection === "LEFT" && direction !== "RIGHT") {
+    direction = "LEFT";
+  }
+
+  if (newDirection === "RIGHT" && direction !== "LEFT") {
+    direction = "RIGHT";
+  }
+
+}
 
 function draw() {
 
