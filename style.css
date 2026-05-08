@@ -4,7 +4,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  font-family: Arial;
+  font-family: 'Segoe UI', sans-serif;;
 }
 
 h1 {
@@ -15,4 +15,12 @@ canvas {
   background: #222;
   border: 3px solid #00ff88;
   margin-top: 20px;
+}
+h1 {
+  color: #7CFFCB;
+  text-shadow: 0 0 10px #00ff88;
+}
+
+h2 {
+  color: white;
 }

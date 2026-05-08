@@ -13,6 +13,7 @@ let food = {
 };
 
 let direction = "RIGHT";
+let score = 0;
 
 document.addEventListener("keydown", updateDirection);
 
@@ -75,6 +76,11 @@ function draw() {
     snakeY === food.y
   ) {
 
+    score++;
+
+    document.getElementById("score").innerText =
+    "Pontuação: " + score;
+
     food = {
       x: Math.floor(Math.random() * 20) * box,
       y: Math.floor(Math.random() * 20) * box
@@ -83,6 +89,26 @@ function draw() {
   } else {
 
     snake.pop();
+
+  }
+
+  if (
+  snakeX < 0 ||
+  snakeY < 0 ||
+  snakeX >= 400 ||
+  snakeY >= 400
+) {
+
+  alert("Game Over!");
+
+  snake = [{ x: 200, y: 200 }];
+
+  direction = "RIGHT";
+
+  score = 0;
+
+  document.getElementById("score").innerText =
+    "Pontuação: 0";
 
   }
 
