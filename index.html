@@ -1,39 +1,90 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
+
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
   <title>Snake Rush</title>
 
   <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
 
   <div class="game-container">
 
     <h1>🐍 Snake Rush</h1>
 
-    <h2 id="score">Pontuação: 0</h2>
+    <h2 id="score">
+      Pontuação: 0
+    </h2>
 
-    <canvas id="gameCanvas" width="400" height="400"></canvas>
+    <div class="canvas-wrapper">
 
-    <div class="controls">
+      <canvas
+        id="gameCanvas"
+        width="400"
+        height="400"
+      ></canvas>
 
-      <button onclick="setDirection('UP')">⬆️</button>
+      <div id="gameOverScreen">
 
-      <div class="horizontal-controls">
-        <button onclick="setDirection('LEFT')">⬅️</button>
+        <h2>GAME OVER</h2>
 
-        <button onclick="setDirection('DOWN')">⬇️</button>
+        <p id="finalScore">
+          Pontuação: 0
+        </p>
 
-        <button onclick="setDirection('RIGHT')">➡️</button>
+        <button onclick="restartGame()">
+          🔄 Jogar Novamente
+        </button>
+
       </div>
 
     </div>
+
+    <div class="controls">
+
+      <button onclick="setDirection('UP')">
+        ⬆️
+      </button>
+
+      <div class="horizontal-controls">
+
+        <button onclick="setDirection('LEFT')">
+          ⬅️
+        </button>
+
+        <button onclick="setDirection('DOWN')">
+          ⬇️
+        </button>
+
+        <button onclick="setDirection('RIGHT')">
+          ➡️
+        </button>
+
+      </div>
+
+    </div>
+
+    <button
+      id="restartButton"
+      onclick="restartGame()"
+    >
+      🔄 Reiniciar
+    </button>
 
   </div>
 
   <script src="script.js"></script>
 
 </body>
+
 </html>
